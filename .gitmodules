@@ -1,0 +1,3 @@
+[submodule "0/calc"]
+	path = 0/calc
+	url = https://github.com/deadplugx/calc.git
